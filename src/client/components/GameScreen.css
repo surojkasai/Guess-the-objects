@@ -1,0 +1,129 @@
+.game-root {
+  text-align: center;
+  padding: 0.5vh 2vw;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: visible;
+}
+
+.game-title {
+  font-size: 6vw;
+  color: white;
+}
+
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2vw;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 1vh auto;
+}
+
+
+.action-btn
+{
+  color: white;
+}
+.stats {
+  flex: 1 1 auto;
+  text-align: center;
+  font-size: 2.8vw;
+  color: white;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 1vh auto;
+  border-radius: 6px;
+   outline: 4px solid transparent;
+  transition: outline-color 0.2s ease;
+}
+.image-container.correct {
+ outline-color: green;
+}
+.image-container.wrong {
+   outline-color: red;
+}
+
+.game-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+
+.game-actions
+{
+  color: white;
+}
+
+
+.tile-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 1px;
+}
+.tile {
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(15px);
+  border-radius: 4px;
+  transition: all 0.4s ease;
+}
+.tile.revealed {
+  background-color: transparent;
+  backdrop-filter: none;
+}
+
+.word-blanks {
+  display: flex;
+  justify-content: center;
+  gap: 0.5vw;
+  margin-bottom: 1.5vh;
+  flex-wrap: wrap;
+}
+.blank {
+  font-size: 5vw;
+  border-bottom: 2px solid rgb(255, 255, 255);
+  min-width: 4vw;
+  text-align: center;
+  color: white;
+}
+.blink {
+  animation: blink 1s infinite;
+  display: inline-block;
+  color: white;
+}
+
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.6vw;
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+.letter-btn {
+  padding: 0.5em;
+  font-size: 4vw;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.letter-btn:active {
+  background: #ccc;
+  transform: scale(0.95);
+}

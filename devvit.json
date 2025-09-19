@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "guess-the-object",
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "entry": "index.html",
+        "permissions": ["reddit"],
+        "redis":true
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "media": {},
+  "menu": {
+    "items": [
+      {
+        "label": "Create a new post",
+        "description": "guess-the-object",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/post-create"
+      }
+    ]
+  },
+  "triggers": {
+    "onAppInstall": "/internal/on-app-install"
+  },
+  "permissions": {
+    "http": {
+      "enable": true,
+      "domains": [
+        "engaged-peacock-6980.upstash.io",
+        "api.upstash.com"
+      ]
+    },
+    "redis": true
+  },
+  "dev": {
+    "subreddit": "guess_the_object_dev"
+  }
+}

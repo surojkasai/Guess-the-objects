@@ -1,0 +1,99 @@
+/* App.css */
+
+/* Background with subtle gradient for a game-like feel */
+.app-container {
+  text-align: center;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ff8a00, #e52e71);
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Home screen wrapper */
+.home-screen,
+.stats-screen {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffffdd;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.app-title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+/* Subtitle */
+.app-subtitle {
+  margin-bottom: 35px;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Stats title */
+.stats-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Stats text */
+.stats-text {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Primary button (Play) */
+.primary-button {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff8a00, #ff5f6d);
+  color: white;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0,0,0,0.2);
+}
+
+/* Secondary button (Stats, Back) */
+.secondary-button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 12px;
+  background: #f2f2f2;
+  color: #333;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.secondary-button:hover {
+  background: #e5e5e5;
+  transform: translateY(-2px);
+}
