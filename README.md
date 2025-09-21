@@ -19,7 +19,7 @@ A simple and funny guessing game where users reveal hidden objects behind window
 
 ## Demo
 - Test Subreddit: [Link to subreddit post](https://www.reddit.com/r/guess_the_object_dev/?playtest=guess-the-object)
-- Video walkthrough (optional): [(https://youtube.com/shorts/SbSbX3UFjxU?feature=share)]
+- Video walkthrough: [(https://youtube.com/shorts/SbSbX3UFjxU?feature=share)]
 
 ## Installation (for local development)
 ```bash

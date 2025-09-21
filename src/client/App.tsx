@@ -74,32 +74,6 @@ export const App = () => {
           <span>Your Stats</span>
         </h2>
 
-        {/* {loading ? (
-          <p className="text-gray-300 mb-6">Loading leaderboard...</p>
-        ) : (
-          <div className="text-left max-h-96 overflow-y-auto">
-            {leaderboard.map((entry, index) => (
-              <div
-                key={entry.username + index}
-                className="flex justify-between p-2 rounded-md mb-1 bg-gray-800 text-gray-200"
-              >
-                <span>
-                  {index + 1}. {entry.username}
-                </span>
-                <span>
-                  Score: {entry.score} | Time: {Math.floor(entry.totalTime / 60)}:{String(entry.totalTime % 60).padStart(2, "0")}
-                </span>
-              </div>
-            ))}
-          </div>
-        )} */}
-
-        {/* return (
-  <div className="bg-gray-700 p-6 rounded-2xl shadow-2xl w-full max-w-lg mx-4">
-    <h2 className="text-2xl font-bold mb-4 text-white flex items-center justify-center space-x-2">
-      <BarChart2 size={24} />
-      <span>Your Stats</span>
-    </h2> */}
 
     {loading ? (
       <p className="text-gray-300 text-center py-4">Loading leaderboard...</p>
@@ -135,14 +109,7 @@ export const App = () => {
       </div>
     )}
 
-    {/* <button
-      onClick={onBack}
-      className="w-full mt-4 py-2 px-4 text-base font-bold rounded-lg transition-all duration-200 ease-in-out bg-gray-600 text-white hover:bg-gray-500"
-    >
-      Back
-    </button>
-  </div>
-); */}
+    
 
         <button
           onClick={onBack}
